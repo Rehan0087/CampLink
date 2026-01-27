@@ -1,0 +1,12 @@
+.git
+.vscode
+docs
+
+**/node_modules
+client/dist
+
+**/*.db
+**/*.sqlite
+
+server/.env
+

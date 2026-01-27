@@ -1,0 +1,30 @@
+{
+  "name": "camplink-server",
+  "version": "1.0.0",
+  "description": "Backend for CampLink campus hub",
+  "main": "src/index.js",
+  "scripts": {
+    "prestart": "node database/scripts/bootstrap.js && node database/scripts/migrate.js",
+    "start": "node src/index.js",
+    "predev": "node database/scripts/bootstrap.js && node database/scripts/migrate.js && node database/scripts/seed.js",
+    "dev": "nodemon src/index.js",
+    "init-db": "node database/scripts/init.js",
+    "seed-db": "node database/scripts/seed.js",
+    "migrate-db": "node database/scripts/migrate.js",
+    "check:db": "node scripts/check-db.js",
+    "check:users": "node scripts/check-users.js",
+    "check:user6": "node scripts/check-user-6.js",
+    "verify:db": "node scripts/verify-db-save.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

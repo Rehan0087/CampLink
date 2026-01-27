@@ -1,0 +1,25 @@
+# Dependencies / builds
+**/node_modules/
+**/dist/
+
+# Env files (commit examples only)
+**/.env
+**/.env.*
+!**/.env.example
+
+# SQLite / local DB artifacts
+**/*.db
+**/*.db-*
+**/*.sqlite
+**/*.sqlite3
+**/*.db-wal
+**/*.db-shm
+**/*.sqlite-wal
+**/*.sqlite-shm
+
+# Runtime uploads
+server/uploads/
+
+# IDE / OS
+.vscode/
+.vs/

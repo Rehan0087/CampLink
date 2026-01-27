@@ -1,0 +1,16 @@
+# SQLite database artifacts (keep these out of git)
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+*.sqlite-shm
+*.sqlite-wal
+_tmp_*.db
+_tmp_*.sqlite
+
+# Data lives under database/data/
+data/*
+!data/.gitignore
+

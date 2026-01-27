@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      SERVE_CLIENT: "true"
+      DB_PATH: "database/data/groupfinder.db"
+      SECRET_KEY: "change-me"
+    volumes:
+      - camplink-db:/app/server/database/data
+    restart: unless-stopped
+
+volumes:
+  camplink-db:
